@@ -1,0 +1,20 @@
+{
+  "name": "spark_nlp",
+  "package": "spark-nlp",
+  "version": "1.0.0",
+  "title": "مكتبة spark_nlp — مكتبة com للغة APL للغة APL",
+  "description": "مكتبة com للغة APL. كلمات عربية للغة APL تلف حزمة com.",
+  "entry": "spark_nlp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "spark-nlp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "spark_nlp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-spark_nlp"
+}
