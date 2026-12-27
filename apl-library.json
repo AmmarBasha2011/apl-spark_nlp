@@ -3,13 +3,14 @@
   "package": "spark-nlp",
   "version": "1.0.0",
   "title": "مكتبة spark_nlp للغة APL",
-  "description": "مكتبة com للغة APL. كلمات عربية للغة APL تلف حزمة com. pyspark (~300 MB)",
+  "description": "مكتبة com للغة APL. كلمات عربية للغة APL تلف حزمة com. pyspark (~300 MB) pyspark, numpy (~14 MB) is ours, not upstream's: the distribution's own metadata does not declare it and the import names it.",
   "entry": "spark_nlp_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
   "requires": [
     "spark-nlp",
-    "pyspark"
+    "pyspark",
+    "numpy"
   ],
   "libraries": [],
   "keywords": [
