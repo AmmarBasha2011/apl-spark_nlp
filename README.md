@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة spark_nlp للغة APL
 
 مكتبة sparknlp للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sparknlp`.
